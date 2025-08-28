@@ -1,0 +1,2 @@
+[34m2025-08-25 20:39:04.429 UTC 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+Error: got unexpected status: BAD_REQUEST -- error applying config update to existing channel 'cip-common': error authorizing update: ConfigUpdate for channel '' but envelope for channel 'cip-common'

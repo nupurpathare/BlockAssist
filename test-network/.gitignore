@@ -1,0 +1,23 @@
+# Fabric crypto material & artifacts
+organizations/
+channel-artifacts/
+addOrg3/crypto-config/
+addOrg4/crypto-config/
+addOrg3/fabric-ca/
+addOrg4/fabric-ca/
+
+# Docker data & build artifacts
+*.tar.gz
+*.block
+*.pb
+*.tx
+
+# Generated json
+*config_block.json
+*config_update.json
+*modified_config.json
+
+# Logs & temp
+*.log
+tmp/
+*.tmp

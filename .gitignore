@@ -1,0 +1,24 @@
+# Fabric crypto material & artifacts
+organizations/
+test-network/organizations/
+test-network/channel-artifacts/
+test-network/addOrg3/crypto-config/
+test-network/addOrg4/crypto-config/
+test-network/addOrg3/fabric-ca/
+test-network/addOrg4/fabric-ca/
+
+# Docker data & build artifacts
+*.tar.gz
+*.block
+*.pb
+*.tx
+
+# Generated json
+*config_block.json
+*config_update.json
+*modified_config.json
+
+# Logs & temp
+*.log
+tmp/
+*.tmp
